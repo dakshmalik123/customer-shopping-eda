@@ -13,7 +13,7 @@ Exploratory analysis of retail transaction data (`Project1_Customer_Shopping_EDA
 ## Data Caveats
 - Unlabeled currency units; some charts use `1e6` / `1e7` scaling.
 - Covers `2021-01-01` to `2023-03-08` (27 months); `2023-03` is partial (970 invoices, `683,721.31`).
-- Verified `orders == rows` (one row per order). Raw/cleaned CSV (`8.4 MB`) is kept outside the repo due to size.
+- Verified `orders == rows` (one row per order). Raw/cleaned CSV (`8.4 MB`) is kept outside the repo for clean version control.
 
 ## Key Findings
 **Revenue trend:** Monthly revenue stays mostly steady between ~2.3M and ~2.8M (1e6 scale) from 2021-01 to 2023-02, then drops sharply in the partial final month of 2023-03 (970 invoices, 683,721.31).
